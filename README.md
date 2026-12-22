@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Lookupscout is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://lookupscout.com
+LookupScout offers a phone, email and IP lookup API and MCP server that lets developers validate contact data, detect fake sign‑ups and clean call lists. The service provides 54 products—including phone validation, email authentication, IP lookup and firmographic data—accessible via a single credit balance, a dashboard or bulk CSV jobs. It targets call teams, lead‑generation teams, SaaS founders and other businesses that need to filter bad data before outreach.
+
+**Areas:** Phone validation · Email validation · IP lookup · API · Lead generation · Call teams · SaaS founders
+
+## Lookupscout on APIs.io
+
+Everything profiled for Lookupscout is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lookupscout-com/](https://apis.io/providers/lookupscout-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Lookupscout Account API](https://apis.io/apis/lookupscout-com/lookupscout-com-account-api/) — Your team, balance and the product list.
+- [Lookupscout Bulk jobs API](https://apis.io/apis/lookupscout-com/lookupscout-com-bulk-jobs-api/) — Lists of inputs, run in the background.
+- [Lookupscout Lookups API](https://apis.io/apis/lookupscout-com/lookupscout-com-lookups-api/) — One lookup per request.
+- [Lookupscout Webhooks API](https://apis.io/apis/lookupscout-com/lookupscout-com-webhooks-api/) — Endpoints that get events, signed with their secret.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Lookupscout Com Webhooks](https://apis.io/asyncapis/lookupscout-com/lookupscout-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Lookupscout Agentic Access](https://apis.io/agentic-access/lookupscout-com/lookupscout-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Lookupscout Com Context](https://apis.io/jsonld/lookupscout-com/lookupscout-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Lookupscout API Rules](https://apis.io/rules/lookupscout-com/lookupscout-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Lookupscout Authentication](https://apis.io/security/lookupscout-com/lookupscout-com-authentication/)
+- [Lookupscout Domain Security](https://apis.io/security/lookupscout-com/lookupscout-com-domain-security/)
+- [Lookupscout Vulnerability Disclosure](https://apis.io/security/lookupscout-com/lookupscout-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Lookupscout Plans Pricing](https://apis.io/plans/lookupscout-com/lookupscout-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Lookupscout Rate Limits](https://apis.io/rate-limits/lookupscout-com/lookupscout-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://lookupscout.com)
+- [Documentation](https://lookupscout.com/docs/api)
+- [Getting started](https://lookupscout.com/docs/mcp/quickstart)
+- [Pricing](https://lookupscout.com/pricing)
+- [Changelog](https://lookupscout.com/changelog)
+- [Blog](https://lookupscout.com/blog)
+- [Security](https://lookupscout.com/security)
+- [Terms of service](https://lookupscout.com/legal/terms)
+- [Privacy policy](https://lookupscout.com/legal/privacy)
+- [GitHub](https://github.com/LookupScout)
+
+## API Evangelist rating
+
+**Kin Score 64.9** — strong · rubric 0.27.0 · scored 2026-12-21
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 58.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 67.9 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 73.2 |
+
+**Agent readiness 68.8** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | unknown |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lookupscout-com/](https://apis.io/providers/lookupscout-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Lookupscout: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lookupscout-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
